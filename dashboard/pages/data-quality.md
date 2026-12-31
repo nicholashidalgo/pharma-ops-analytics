@@ -67,6 +67,6 @@ Drug spending anomalies detected using z-score analysis (> 2 standard deviations
 
 This project includes full governance documentation:
 
-- **KPI Dictionary**: Every metric with formula, grain, exclusions, and owner. See [`docs/governance/kpi_dictionary.md`](https://github.com/nicholasjh-work/pharma-ops-analytics/blob/main/docs/governance/kpi_dictionary.md)
-- **RBAC Model**: Role definitions with Snowflake, Power BI, BigQuery, and Databricks RLS implementations. See [`docs/governance/rbac_model.md`](https://github.com/nicholasjh-work/pharma-ops-analytics/blob/main/docs/governance/rbac_model.md)
-- **PII Handling Policy**: Data classification, HIPAA adaptation guide, retention schedule. See [`docs/governance/pii_handling_policy.md`](https://github.com/nicholasjh-work/pharma-ops-analytics/blob/main/docs/governance/pii_handling_policy.md)
+- **KPI Dictionary**: Every metric with formula, grain, exclusions, and owner. See [`docs/governance/kpi_dictionary.md`](https://github.com/nicholashidalgo/pharma-ops-analytics/blob/main/docs/governance/kpi_dictionary.md)
+- **RBAC Model**: Role definitions with Snowflake, Power BI, BigQuery, and Databricks RLS implementations. See [`docs/governance/rbac_model.md`](https://github.com/nicholashidalgo/pharma-ops-analytics/blob/main/docs/governance/rbac_model.md)
+- **PII Handling Policy**: Data classification, HIPAA adaptation guide, retention schedule. See [`docs/governance/pii_handling_policy.md`](https://github.com/nicholashidalgo/pharma-ops-analytics/blob/main/docs/governance/pii_handling_policy.md)

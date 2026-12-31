@@ -118,7 +118,7 @@ Six pages covering all business unit domains:
 
 ```bash
 # Clone
-git clone https://github.com/nicholasjh-work/pharma-ops-analytics.git
+git clone https://github.com/nicholashidalgo/pharma-ops-analytics.git
 cd pharma-ops-analytics
 
 # Python environment

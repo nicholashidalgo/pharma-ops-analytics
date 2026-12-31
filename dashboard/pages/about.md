@@ -53,7 +53,7 @@ Mart domains map to business units:
 
 ## Source Code
 
-[github.com/nicholasjh-work/pharma-ops-analytics](https://github.com/nicholasjh-work/pharma-ops-analytics)
+[github.com/nicholashidalgo/pharma-ops-analytics](https://github.com/nicholashidalgo/pharma-ops-analytics)
 
 ---
 
